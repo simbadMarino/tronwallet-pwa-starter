@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+#build
+dist/
+
+# Log files
+*.log
+
+# Environment variables
+.env
+.env.local
+
+addresses.csv
